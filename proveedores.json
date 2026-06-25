@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "razonSocial": "Distribuidora Sur",
+    "telefono": "11-4444-5555",
+    "email": "contacto@distsur.com",
+    "ciudad": "Buenos Aires"
+  },
+  {
+    "id": 2,
+    "razonSocial": "TecnoMayorista S.A.",
+    "telefono": "341-555-6666",
+    "email": "ventas@tecnomayorista.com",
+    "ciudad": "Rosario"
+  },
+  {
+    "id": 3,
+    "razonSocial": "Alimentos del Interior",
+    "telefono": "261-999-8888",
+    "email": "info@alimentosinterior.com",
+    "ciudad": "Mendoza"
+  }
+]

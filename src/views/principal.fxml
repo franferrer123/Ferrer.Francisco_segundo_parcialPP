@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+
+<VBox xmlns:fx="http://javafx.com" fx:controller="controller.ControladorTienda" prefHeight="600.0" prefWidth="850.0">
+    <children>
+        <Label text="Lienzo limpio para la Tienda Comercial" />
+    </children>
+</VBox>
